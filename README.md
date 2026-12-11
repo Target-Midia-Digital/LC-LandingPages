@@ -1,9 +1,21 @@
-# LC Negócios Imobiliários – Casa Forquilhas (149762)
+# LC Negócios Imobiliários: site de imóveis
 
-Landing page do imóvel **149762 - Casa Forquilhas - São José/SC** para campanhas de Meta Ads.
+No ar em: https://lc-negocios-imobiliarios.gerencia.tech (Coolify publica este repositório a cada atualização).
 
-- Arquivo da página: `index.html` (as fotos e a logo carregam direto do site da LC).
-- Formulário: envia os leads para o C2S da LC pela ponte no Google Apps Script e chegam como "[149762] - Casa Forquilhas - São José/SC".
-- Antes de rodar anúncios: colar o Pixel do Meta no lugar marcado no topo do `index.html`.
+Site estático (só HTML), feito para as campanhas de Meta Ads da LC Negócios. Os leads do formulário vão para o C2S.
 
-Para alterar textos, fotos ou preço, gere a LP de novo pelo modelo (projeto "LP Imoveis - Target") e substitua o `index.html`.
+## Estrutura
+- `index.html`: **home**, a vitrine com todos os imóveis. Cada card leva para a LP do imóvel.
+- `<código>-<nome>/index.html`: **LP de cada imóvel** (uma pasta por imóvel)
+  - `149762-casa-forquilhas/`: Casa Forquilhas, São José/SC
+  - `149783-apto-barra-do-aririu/`: Apto Barra do Aririú, Palhoça/SC
+  - `149296-casa-nova-palhoca/`: Casa Nova Palhoça, Palhoça/SC
+
+As fotos e a logo carregam direto do site da LC, então não há outros arquivos.
+
+## Publicação
+- **Domínio único (mais simples):** publique a pasta inteira. Exemplo: `dominio.com.br/` abre a home e `dominio.com.br/149783-apto-barra-do-aririu/` abre a LP. Os links da home já apontam para as pastas.
+- **Subdomínios:** aponte cada subdomínio para a pasta do imóvel (ex.: `149783.dominio.com.br` → `149783-apto-barra-do-aririu/`). Avise a Target qual é o domínio, para os links da home serem gerados com os subdomínios.
+
+## Atualizações
+Imóveis novos entram como pasta nova, e a home é atualizada com o card. Nenhum imóvel é removido sem pedido.
